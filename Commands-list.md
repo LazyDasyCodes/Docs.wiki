@@ -1,0 +1,9 @@
+**.Ping**
+**.api**
+**.8ball**
+**.invite**
+**.kick**
+**.warn**
+**.ban**
+**.chat**
+**.clear**
